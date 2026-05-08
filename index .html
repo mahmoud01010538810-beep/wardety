@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Our Love Story ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div id="login">
+    <h1>بحبك ❤️</h1>
+    <div class="heart-title">Our Love Story</div>
+
+    <input type="password" id="pass" placeholder="Enter Password">
+    <button onclick="openMessage()">Enter ✨</button>
+</div>
+
+<!-- FIRST MESSAGE -->
+<div id="firstPage" class="hidden">
+    <div class="message-box">
+        <h2>🌸 وردتي 🌸</h2>
+
+        <p id="typedText"></p>
+
+        <button onclick="goStory()">Next ➜</button>
+        <button onclick="goBackToLogin()">⬅ Back</button>
+    </div>
+</div>
+<div class="hearts"></div>
+
+<!-- STORY -->
+ <button onclick="goBackToMessage()" style="margin:20px;">⬅ Back</button>
+<div id="story" class="hidden">
+
+<div class="story-box">
+✨ بدايتنا كانت 8/9/2025 ✨<br>
+😂😂قولتلك ابعتلك حاجة واتضايقتي مني عشان مقولتلكيش عفوًا    
+</div>
+
+<div class="story-box">
+💙 بداية كلامنا كانت 15/9/2025 💙<br>
+كنتِ بتعملي خير 😂 ودخلتي تقولي متزعلش لو رديت عليك <br>
+ومن هنا بدأنا كأصحاب ❤️
+</div>
+
+<div class="story-box">
+ بدأنا نتكلم واحدة واحدة<br>
+  🥹وبدأتِ تغلي عندي حبة حبة<br>
+  🥲لحد ما قولتلك منتكلمش <br>
+قعدنا من 17/1/2026 لـ 27/3/2026<br>
+ 🥲 حوالي 68  يوم  و 21 دقيقه   
+</div>
+
+<div class="story-box">
+❤️ حصل اللي مكانش على البال والخاطر<br>
+رجعنا تاني واعترفنا بحبنا<br>
+وكل واحد عرف إن التاني مكانش ناسيه ❤️
+</div>
+
+<div class="story-box">
+♥️🥰🥰 أول مرة أقولك بحبك<br>
+28/3/2026 - الساعة 1:01
+</div>
+<!-- الدائرة -->
+<div class="message-circle" onclick="openFinalMsg()">
+    💌
+</div>
+
+<!-- الرسالة -->
+<div id="finalMsg" class="popup">
+    <div class="popup-content">
+
+        <p>
+        انت اهم حاجه عندي يا دودو ❤️<br><br>
+
+        ومقدرش ازعلك يا قلبي ولا ازعل منك مهما عملت<br><br>
+
+        واهم حاجه عندي تكون مبسوط وفرحان دايما يا قلبي ❤️<br><br>
+
+        وربنا يقدرني واخليك اسعد واحد في الدنيا 💖
+        </p>
+
+        <h2>بحبك يا دودوو ❤️</h2>
+
+        <button onclick="closeFinalMsg()">Close</button>
+
+    </div>
+</div>
+</div>
+
+<audio id="song" src="song.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
